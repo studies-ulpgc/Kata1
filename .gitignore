@@ -1,5 +1,9 @@
 ### IntelliJ IDEA ###
 out/
+target/
+*.class
+*.jar
+
 !**/src/main/**/out/
 !**/src/test/**/out/
 
